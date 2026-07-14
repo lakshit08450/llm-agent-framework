@@ -1,0 +1,8 @@
+# Core framework has no hard dependencies beyond the standard library.
+# Install only the SDKs for the providers you actually use:
+
+python-dotenv>=1.0.0    # auto-loads .env into os.environ (see .env.example)
+openai>=1.40.0          # OpenAI, Groq, OpenRouter, Mistral (all OpenAI-compatible)
+anthropic>=0.34.0        # Anthropic
+google-genai>=0.3.0      # Gemini
+# Ollama and the mock provider use urllib only — no extra package needed.
